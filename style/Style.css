@@ -1,0 +1,135 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+
+nav{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: bisque;
+    padding-bottom: 10px;
+}
+
+nav h1{
+    display: flex;
+    align-items: baseline;
+    padding-bottom: 20px;
+}
+
+nav a{
+    font-size: 19px;
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+    transition: 0.8s;
+    padding: 10px;
+    border-radius: 12px;
+    margin: 20px;
+}
+
+nav a:hover{
+    transition: 0.8s;
+    background-color: burlywood;
+}
+
+.Principales{
+    display: flex;
+    justify-content: space-around;
+    padding-top: 25px; 
+    gap: 10px;
+    flex-wrap: wrap;
+    background-color: beige;
+}
+
+.Principal{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 1000px;
+}
+
+.Principal img{
+    width: 500px;
+    height: 280px;
+    border-radius: 10px;
+}
+
+.Principal h2{
+    font-size: 40px;
+    font-weight: 400;
+}
+
+.Viajes{
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    flex-wrap: wrap;
+    background-color: beige;
+    padding-bottom: 10px;
+}
+
+.Viaje{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 350px;
+    padding-top: 20px;
+}
+
+.Viaje img{
+    width: 300px;
+    height: 180px;
+    border-radius: 10px;
+}
+
+.Viaje h3{
+    font-size: 30px;
+    font-weight: 400;
+}
+
+.Viaje a{
+    display: flex;
+}
+
+.Viaje p{
+    text-align: justify;
+}
+
+footer{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: whitesmoke;
+    padding: 30px;
+}
+
+footer a{
+    font-size: 19px;
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+    transition: 0.8s;
+    padding: 10px;
+    border-radius: 12px;
+    margin: 20px;
+}
+
+@media (width < 550px){
+    nav{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .Principal{
+        width: 350px;
+    }
+
+    .Principal img{
+        width: 350px;
+        height: 200px;
+    }
+}
